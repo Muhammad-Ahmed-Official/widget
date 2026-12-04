@@ -13,7 +13,7 @@ if revision ~= tonumber(ARGV[2]) then return 0 end
 redis.call('HSET', KEYS[1], ARGV[1], ARGV[3])
 return 1`;
 
-// Without a database, settings are kept in a file on your own computer.
+// Without Redis, chatbots are kept in a file. Push it to GitHub to update the online version.
 async function readFileSites(): Promise<Record<string, Site>> {
   try {
     return JSON.parse(await readFile("data/sites.json", "utf8"));

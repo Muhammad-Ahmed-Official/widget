@@ -43,6 +43,3 @@ next-env.d.ts
 
 # built from widget/
 /public/widget.js
-
-# chatbot settings saved on this computer
-/data/

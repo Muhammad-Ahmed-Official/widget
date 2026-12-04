@@ -13,10 +13,10 @@ server is running, other people on your network may be able to open them.
 
 ## Put it online (Vercel)
 
-1. Import the project into Vercel and connect an Upstash Redis database in its Storage tab.
+1. Import the project into Vercel.
 2. Add `AI_PROVIDER` and your AI key as environment variables, then deploy.
-3. Copy the two database settings from Vercel into your `.env` and restart `npm run dev`. From then on, changes you save
-   at `/admin` go live straight away. Chatbots you made before this step are in `data/sites.json` and are not copied.
+3. Chatbots are saved in `data/sites.json`. After changing one at `/admin`, push that file to GitHub and Vercel updates.
+   If the repository is public, anyone can read it, including any "Leave a message" webhook link.
 4. Set a spending limit with your AI provider. The widget limits each visitor, but it is public.
 
 ## Add it to a website

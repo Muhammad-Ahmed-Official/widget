@@ -1,0 +1,250 @@
+{
+  "brightside": {
+    "id": "brightside",
+    "revision": 1,
+    "enabled": true,
+    "type": "cafe",
+    "name": "Brightside Coffee",
+    "icon": "coffee",
+    "logoUrl": "",
+    "position": "right",
+    "webhook": "",
+    "status": "Online · replies instantly",
+    "launcher": "Questions? Ask us",
+    "theme": {
+      "primary": "#B9532A",
+      "secondary": "#DA842B"
+    },
+    "greeting": [
+      "Hey there! I’m the Brightside helper.",
+      "Ask me about opening hours, the menu, beans and subscriptions, events or private hire."
+    ],
+    "domains": [
+      "example.com"
+    ],
+    "timezone": "Europe/London",
+    "hours": [
+      {
+        "open": "09:00",
+        "close": "17:00"
+      },
+      {
+        "open": "07:30",
+        "close": "18:00"
+      },
+      {
+        "open": "07:30",
+        "close": "18:00"
+      },
+      {
+        "open": "07:30",
+        "close": "18:00"
+      },
+      {
+        "open": "07:30",
+        "close": "18:00"
+      },
+      {
+        "open": "07:30",
+        "close": "20:00"
+      },
+      {
+        "open": "08:00",
+        "close": "20:00"
+      }
+    ],
+    "contacts": [
+      {
+        "icon": "phone",
+        "label": "Call the café",
+        "detail": "+44 20 0000 0000",
+        "href": "tel:+442000000000"
+      },
+      {
+        "icon": "mail",
+        "label": "Email us",
+        "detail": "hello@example.com",
+        "href": "mailto:hello@example.com"
+      },
+      {
+        "icon": "message",
+        "label": "Message us",
+        "detail": "Usually replies in 10 minutes",
+        "href": "https://wa.me/442000000000"
+      }
+    ],
+    "qa": [
+      {
+        "id": "open-now",
+        "question": "Are you open now?",
+        "chip": true,
+        "aliases": [
+          "Are you open",
+          "Are you open right now",
+          "Are you open today",
+          "Is the café open"
+        ],
+        "action": "open-status"
+      },
+      {
+        "id": "menu",
+        "question": "What’s on the menu?",
+        "chip": true,
+        "aliases": [
+          "menu",
+          "Can I see the menu",
+          "What do you serve",
+          "Do you have a menu"
+        ],
+        "answer": "We serve espresso drinks, filter coffee, tea, pastries and toasted sandwiches. A flat white is £3.60 and pastries start at £2.80."
+      },
+      {
+        "id": "subscription",
+        "question": "Coffee subscription",
+        "chip": true,
+        "aliases": [
+          "How does the coffee subscription work",
+          "Do you have a coffee subscription",
+          "subscription"
+        ],
+        "answer": "Our subscription sends freshly roasted beans every two or four weeks, from £12 a bag with free delivery. You can pause or cancel at any time."
+      },
+      {
+        "id": "events",
+        "question": "Book the space for an event",
+        "chip": true,
+        "aliases": [
+          "Can I book the space",
+          "private hire",
+          "Do you do private hire",
+          "Can I hire the café"
+        ],
+        "answer": "Yes, you can hire the café in the evening for up to 40 guests. Tell the team your date and guest numbers and they’ll send a quote."
+      },
+      {
+        "id": "person",
+        "question": "Talk to a person",
+        "chip": true,
+        "aliases": [
+          "Talk to a human",
+          "Speak to someone",
+          "Contact",
+          "Contact details",
+          "How do I contact you"
+        ],
+        "action": "contact"
+      }
+    ],
+    "instructions": "You are the friendly chat assistant for {{business_name}}, a neighbourhood café. Be warm and brief, like a barista who knows the regulars.",
+    "knowledge": "Brightside Coffee is a neighbourhood café and roastery.\nMilk options: whole, semi-skimmed, oat and soy. Oat and soy cost 40p extra.\nVegan food: banana bread and a hummus and roast pepper sandwich.\nDogs are welcome. There is free Wi-Fi and step-free access."
+  },
+  "dental-clinic": {
+    "id": "dental-clinic",
+    "revision": 1,
+    "enabled": false,
+    "type": "dental",
+    "name": "Dental Clinic",
+    "domains": [],
+    "timezone": "Asia/Karachi",
+    "hours": [
+      null,
+      {
+        "open": "09:00",
+        "close": "17:00"
+      },
+      {
+        "open": "09:00",
+        "close": "17:00"
+      },
+      {
+        "open": "09:00",
+        "close": "17:00"
+      },
+      {
+        "open": "09:00",
+        "close": "17:00"
+      },
+      {
+        "open": "09:00",
+        "close": "17:00"
+      },
+      null
+    ],
+    "icon": "tooth",
+    "logoUrl": "",
+    "theme": {
+      "primary": "#0F766E",
+      "secondary": "#1C9A90"
+    },
+    "position": "right",
+    "launcher": "Ask our clinic",
+    "status": "Online · replies instantly",
+    "greeting": [
+      "Hello! I’m the Dental Clinic assistant.",
+      "I can help with treatments, prices and appointments. For urgent problems, please call us."
+    ],
+    "qa": [
+      {
+        "id": "book",
+        "question": "Book an appointment",
+        "aliases": [
+          "How do I book an appointment",
+          "appointment",
+          "make an appointment"
+        ],
+        "chip": true,
+        "answer": "<<how to book, with your phone number or booking link>>"
+      },
+      {
+        "id": "emergency",
+        "question": "I have a dental emergency",
+        "aliases": [
+          "emergency",
+          "dental emergency",
+          "emergency appointment"
+        ],
+        "chip": true,
+        "answer": "Please call us now on <<your emergency phone number>>. If you have trouble breathing or swallowing, or bleeding that won’t stop, call your local emergency number straight away."
+      },
+      {
+        "id": "prices",
+        "question": "How much is a check-up?",
+        "aliases": [
+          "check-up price",
+          "prices",
+          "How much does a check-up cost"
+        ],
+        "chip": true,
+        "answer": "<<your check-up price>>"
+      },
+      {
+        "id": "open-now",
+        "question": "Are you open now?",
+        "aliases": [
+          "Are you open",
+          "Are you open right now",
+          "Are you open today"
+        ],
+        "chip": true,
+        "action": "open-status"
+      },
+      {
+        "id": "person",
+        "question": "Talk to a person",
+        "aliases": [
+          "Talk to a human",
+          "Speak to someone",
+          "Contact",
+          "Contact details",
+          "How do I contact you"
+        ],
+        "chip": true,
+        "action": "contact"
+      }
+    ],
+    "instructions": "You are the chat assistant for {{business_name}}, a dental clinic. Be calm, kind and reassuring, as many visitors are nervous about the dentist. Explain treatments in simple words and help visitors book an appointment.",
+    "knowledge": "Treatments and prices: <<for example check-up, cleaning, whitening, implants>>\nInsurance and payment plans: <<what you accept>>\nNew patients: <<how to register>>\nAddress and parking: <<your address>>",
+    "contacts": [],
+    "webhook": ""
+  }
+}

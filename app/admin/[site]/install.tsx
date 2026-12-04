@@ -45,7 +45,13 @@ export function Install({ id, live, domains }: { id: string; live: boolean; doma
           something, your fixed Q&A answers first. If there is no match, the AI answers from your business information. If
           the AI isn’t sure, the visitor sees your contact options.
         </p>
-        <p className="mt-2">Changes you save here later show up on the website without adding the code again.</p>
+        <p className="mt-2">
+          You only add the code once. When you change a chatbot here, push the project to GitHub and the website updates by
+          itself.
+        </p>
+        <Code>{`git add data/sites.json
+git commit -m "Update chatbots"
+git push`}</Code>
       </section>
 
       <Step number={1} title="Put this project online">
@@ -55,15 +61,9 @@ export function Install({ id, live, domains }: { id: string; live: boolean; doma
           <div className="mt-2">
             <Steps>
               <li>Upload this project to GitHub, then import it at vercel.com/new.</li>
-              <li>In the Vercel project, open Storage and connect an Upstash Redis database.</li>
               <li>In Settings, open Environment Variables. Add <code>AI_PROVIDER</code> and your AI key, such as <code>GROQ_API_KEY</code>.</li>
               <li>Deploy again so the new settings are used.</li>
-              <li>Copy the database address and token from Vercel into the <code>.env</code> file on this computer, then restart <code>npm run dev</code>.</li>
             </Steps>
-            <p className="mt-3 rounded-lg border border-amber-300 bg-amber-50 px-4 py-2">
-              Chatbots made before the last step stay on this computer and are not copied online. Connect the database before
-              you set up your real chatbots.
-            </p>
           </div>
         </details>
         <label className="block text-sm font-semibold">
@@ -91,6 +91,7 @@ export function Install({ id, live, domains }: { id: string; live: boolean; doma
             <b className={live ? "text-green-700" : "text-amber-700"}>{live ? "Done" : "To do"}</b>{" "}
             {live ? "Switched on" : "Tick “Switched on” at the top, then Save"}
           </li>
+          <li>Then push to GitHub with the commands above, and wait for Vercel to finish.</li>
         </ul>
       </Step>
 
@@ -136,7 +137,7 @@ export function Install({ id, live, domains }: { id: string; live: boolean; doma
         <p>Open the website and look for the chat button in the bottom corner. Ask one of your fixed questions, then one that isn’t in the list.</p>
         <p className="font-semibold">If the chat button doesn’t appear:</p>
         <ul className="list-disc space-y-1 pl-5">
-          <li>Check that both items in step 2 say Done.</li>
+          <li>Check that both items in step 2 say Done, and that you pushed to GitHub afterwards.</li>
           <li>Wait a minute, then refresh the page.</li>
           <li>If the website uses a caching plugin, clear its cache.</li>
           <li>Check that the online address in step 1 is correct.</li>
